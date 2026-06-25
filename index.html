@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kawka — Między Innymi · Kawiarnia w Łodzi</title>
+  <meta name="description" content="Kawka „Między Innymi" — kameralna kawiarnia na łódzkim Polesiu. Aromatyczna kawa, metody alternatywne, domowe wypieki i śniadania do 13:00. Polskiej Organizacji Wojskowej 17, Łódź." />
+  <meta name="theme-color" content="#cf4d1e" />
+  <meta name="author" content="Kawka — Między Innymi" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant.restaurant" />
+  <meta property="og:title" content="Kawka — Między Innymi · Kawiarnia w Łodzi" />
+  <meta property="og:description" content="Aromatyczna kawa, metody alternatywne, domowe wypieki i śniadania do 13:00. Łódź, Polskiej Organizacji Wojskowej 17." />
+  <meta property="og:locale" content="pl_PL" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Structured data: Local business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Kawiarnia Kawka — Między Innymi",
+    "image": "assets/img/favicon.svg",
+    "servesCuisine": ["Kawa", "Śniadania", "Wypieki"],
+    "priceRange": "20–40 zł",
+    "telephone": "+48791112080",
+    "url": "https://www.instagram.com/kawka_miedzyinnymi/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Polskiej Organizacji Wojskowej 17",
+      "postalCode": "90-248",
+      "addressLocality": "Łódź",
+      "addressCountry": "PL"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "261"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "13:00", "closes": "19:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== Announcement bar ===== -->
+  <div class="topbar">
+    <div class="wrap topbar__inner">
+      <span class="topbar__item"><span class="dot" aria-hidden="true"></span> <span id="open-status">Sprawdzamy godziny…</span></span>
+      <span class="topbar__sep" aria-hidden="true">·</span>
+      <span class="topbar__item topbar__hide">Śniadania podajemy do 13:00</span>
+      <span class="topbar__sep topbar__hide" aria-hidden="true">·</span>
+      <a class="topbar__item" href="tel:+48791112080">791 112 080</a>
+    </div>
+  </div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Kawka — Między Innymi, strona główna">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__word">kawka</span>
+          <span class="brand__cafe">caf<span class="brand__e">é</span></span>
+        </span>
+      </a>
+
+      <nav class="nav__links" id="nav-links" aria-label="Nawigacja główna">
+        <a href="#about">O nas</a>
+        <a href="#menu">Menu</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#kontakt">Kontakt</a>
+        <a class="nav__ig" href="https://www.instagram.com/kawka_miedzyinnymi/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.58 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.21 8.8 2.2 12 2.2Zm0 1.8c-3.14 0-3.51.01-4.75.07-.9.04-1.39.2-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.12.32-.28.81-.32 1.71-.06 1.24-.07 1.61-.07 4.75s.01 3.51.07 4.75c.04.9.2 1.39.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.12.81.28 1.71.32 1.24.06 1.61.07 4.75.07s3.51-.01 4.75-.07c.9-.04 1.39-.2 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.12-.32.28-.81.32-1.71.06-1.24.07-1.61.07-4.75s-.01-3.51-.07-4.75c-.04-.9-.2-1.39-.32-1.71a2.86 2.86 0 0 0-.69-1.06 2.86 2.86 0 0 0-1.06-.69c-.32-.12-.81-.28-1.71-.32C15.51 4.01 15.14 4 12 4Zm0 3.06A4.94 4.94 0 1 1 7.06 12 4.94 4.94 0 0 1 12 7.06Zm0 1.8A3.14 3.14 0 1 0 15.14 12 3.14 3.14 0 0 0 12 8.86Zm5.14-3.2a1.15 1.15 0 1 1-1.15 1.15 1.15 1.15 0 0 1 1.15-1.15Z"/></svg>
+        </a>
+      </nav>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="bean bean--1"></span>
+        <span class="bean bean--2"></span>
+        <span class="bean bean--3"></span>
+      </div>
+
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <span class="eyebrow reveal">Kawiarnia · Łódź, Polesie</span>
+          <h1 class="hero__title reveal">
+            Kawa, śniadania<br />i dobre chwile<span class="hero__amp">—</span>
+            <span class="script">między innymi</span>
+          </h1>
+          <p class="hero__lead reveal">
+            Kameralna kawiarnia, do której wpada się na chwilę, a zostaje na dłużej.
+            Aromatyczna kawa palona z sercem, domowe wypieki i śniadania z dobrego chleba.
+          </p>
+
+          <div class="hero__cta reveal">
+            <a class="btn btn--primary" href="#menu">Zobacz menu</a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Kawiarnia%20Kawka%20Mi%C4%99dzy%20Innymi%2C%20Polskiej%20Organizacji%20Wojskowej%2017%2C%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">
+              Jak dojechać
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M17 7H9M17 7v8"/></svg>
+            </a>
+          </div>
+
+          <div class="hero__meta reveal">
+            <div class="rating">
+              <span class="rating__score">4,9</span>
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span class="rating__count">261 opinii w Google</span>
+            </div>
+            <span class="hero__meta-sep" aria-hidden="true"></span>
+            <span class="hero__price">20–40 zł / os.</span>
+          </div>
+        </div>
+
+        <!-- Hero artwork: line-art latte cup -->
+        <div class="hero__art reveal" aria-hidden="true">
+          <div class="cup-stage">
+            <span class="steam"><i></i><i></i><i></i></span>
+            <svg class="cup" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="110" r="104" class="cup__disc"/>
+              <path class="cup__line" d="M52 92h92v30a46 46 0 0 1-46 46h0a46 46 0 0 1-46-46V92Z"/>
+              <path class="cup__line" d="M144 100h14a20 20 0 0 1 0 40h-9"/>
+              <path class="cup__saucer" d="M40 176h140"/>
+              <path class="cup__foam" d="M70 110a28 14 0 0 0 56 0"/>
+              <path class="cup__heart" d="M98 118c0-7 11-7 11 0 0-7 11-7 11 0 0 7-11 13-11 13s-11-6-11-13Z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Przewiń niżej">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="about section" id="about">
+      <div class="wrap about__inner">
+        <div class="about__text">
+          <span class="kicker reveal">Między Innymi</span>
+          <h2 class="reveal">Miejsce poza <em>mainstreamem</em></h2>
+          <p class="reveal">
+            Zaczęło się od szczęśliwego przypadku — i tak już zostało. „Między Innymi"
+            to kameralna kawiarnia na łódzkim Polesiu, w której liczy się dobra kawa,
+            domowe ciasto i spokój. Mało zgiełku, dużo dobrej energii i obsługa,
+            która naprawdę cieszy się, że jesteś.
+          </p>
+          <p class="reveal">
+            Parzymy klasyki i metody alternatywne, pieczemy po domowemu i robimy
+            śniadania, po które warto wstać. Wpadnij na espresso, zostań na pankejki —
+            <span class="script script--inline">między innymi</span>.
+          </p>
+          <a class="link-arrow reveal" href="#menu">Zajrzyj do menu
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <ul class="about__cards">
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 9h12v5a6 6 0 0 1-12 0V9Zm12 1h2a3 3 0 0 1 0 6h-1M6 5c0-1 1-1.5 1-2.5M10 5c0-1 1-1.5 1-2.5M14 5c0-1 1-1.5 1-2.5M3 21h16"/></svg>
+            </span>
+            <h3>Kawa z charakterem</h3>
+            <p>Espresso i metody alternatywne — przelew, aeropress, chemex.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 1 0 9 9M21 4l-6.5 6.5M12 7v5l3 2"/></svg>
+            </span>
+            <h3>Śniadania do 13:00</h3>
+            <p>Jajecznica na maśle, owsianka, bajgle, pankejki i omlety.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 13c0-4 3-7 7-7s7 3 7 7M3 13h18M5 13l1 6h12l1-6M9 6V3M15 6V4"/></svg>
+            </span>
+            <h3>Domowe wypieki</h3>
+            <p>Jabłecznik jak u babci i desery z bezą — pieczone na miejscu.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Menu ===== -->
+    <section class="menu section" id="menu">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Nasze menu</span>
+          <h2>Co dziś zaparzymy?</h2>
+          <p class="section-head__sub">Ceny w złotówkach. Tam, gdzie dwie liczby — mała / duża.</p>
+        </div>
+
+        <div class="menu__filters reveal" id="menu-filters" role="tablist" aria-label="Kategorie menu">
+          <button class="chip is-active" data-filter="all">Wszystko</button>
+          <button class="chip" data-filter="kawka">Kawka</button>
+          <button class="chip" data-filter="alt">Alternatywna</button>
+          <button class="chip" data-filter="nie">Nie kawka</button>
+          <button class="chip" data-filter="herbata">Herbata</button>
+          <button class="chip" data-filter="sniadania">Śniadanka</button>
+        </div>
+
+        <div class="menu__grid" id="menu-grid">
+
+          <!-- KAWKA -->
+          <article class="mcard reveal" data-cat="kawka">
+            <header class="mcard__head">
+              <h3>Kawka</h3>
+              <span class="mcard__tag">espresso</span>
+            </header>
+            <ul class="mlist">
+              <li><span class="mlist__name">espresso / doppio</span><span class="mlist__lead"></span><span class="mlist__price">8 / 10</span></li>
+              <li><span class="mlist__name">americano</span><span class="mlist__lead"></span><span class="mlist__price">12 / 14</span></li>
+              <li><span class="mlist__name">cappuccino</span><span class="mlist__lead"></span><span class="mlist__price">14 / 16</span></li>
+              <li><span class="mlist__name">latte</span><span class="mlist__lead"></span><span class="mlist__price">14 / 16</span></li>
+              <li><span class="mlist__name">flat white</span><span class="mlist__lead"></span><span class="mlist__price">16</span></li>
+              <li><span class="mlist__name">mocha</span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+              <li><span class="mlist__name">syrop <small>(wybrany smak)</small></span><span class="mlist__lead"></span><span class="mlist__price">2</span></li>
+            </ul>
+          </article>
+
+          <!-- ALTERNATYWNA -->
+          <article class="mcard reveal" data-cat="alt">
+            <header class="mcard__head">
+              <h3>Alternatywna kawka</h3>
+              <span class="mcard__tag">slow coffee</span>
+            </header>
+            <ul class="mlist">
+              <li><span class="mlist__name">przelew</span><span class="mlist__lead"></span><span class="mlist__price">16</span></li>
+              <li><span class="mlist__name">drip</span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+              <li><span class="mlist__name">aeropress</span><span class="mlist__lead"></span><span class="mlist__price">20</span></li>
+              <li><span class="mlist__name">chemex</span><span class="mlist__lead"></span><span class="mlist__price">24</span></li>
+            </ul>
+            <p class="mcard__note">Zapytaj barystę o ziarno dnia ☕</p>
+          </article>
+
+          <!-- NIE KAWKA -->
+          <article class="mcard reveal" data-cat="nie">
+            <header class="mcard__head">
+              <h3>Nie kawka</h3>
+              <span class="mcard__tag">bez kofeiny</span>
+            </header>
+            <ul class="mlist">
+              <li><span class="mlist__name">matcha latte</span><span class="mlist__lead"></span><span class="mlist__price">24</span></li>
+              <li><span class="mlist__name">kurkuma latte</span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+              <li><span class="mlist__name">gorąca czekolada</span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+              <li><span class="mlist__name">kakao</span><span class="mlist__lead"></span><span class="mlist__price">12</span></li>
+              <li><span class="mlist__name">kombucha <small>(mikro Zuza)</small></span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+              <li><span class="mlist__name">sok wyciskany</span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+            </ul>
+          </article>
+
+          <!-- HERBATA -->
+          <article class="mcard reveal" data-cat="herbata">
+            <header class="mcard__head">
+              <h3>Herbata</h3>
+              <span class="mcard__tag">na rozgrzewkę</span>
+            </header>
+            <ul class="mlist">
+              <li>
+                <span class="mlist__name">czarna / earl grey / zielona / biała / czerwona / owocowa / ziołowa
+                  <small>(rumianek, mięta, melisa)</small></span>
+                <span class="mlist__lead"></span><span class="mlist__price">14 / 20</span>
+              </li>
+              <li><span class="mlist__name">duży kubek herbaty z cytryną <small>(z brązowym cukrem lub miodem)</small></span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+              <li><span class="mlist__name">herbata sezonowa <small>(zapytaj jaką mamy)</small></span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+              <li><span class="mlist__name">napar imbirowy</span><span class="mlist__lead"></span><span class="mlist__price">18</span></li>
+              <li><span class="mlist__name">Dzbanówka</span><span class="mlist__lead"></span><span class="mlist__price">24</span></li>
+            </ul>
+          </article>
+
+          <!-- ŚNIADANKA -->
+          <article class="mcard mcard--wide reveal" data-cat="sniadania">
+            <header class="mcard__head">
+              <h3>Śniadanka</h3>
+              <span class="mcard__tag mcard__tag--accent">do 13:00</span>
+            </header>
+            <ul class="mlist mlist--desc">
+              <li>
+                <div class="mlist__row"><span class="mlist__name">proste śniadanie</span><span class="mlist__lead"></span><span class="mlist__price">30</span></div>
+                <p class="mlist__desc">jajecznica na maśle + zielona sałatka + dobry chleb</p>
+              </li>
+              <li>
+                <div class="mlist__row"><span class="mlist__name">owsianka</span><span class="mlist__lead"></span><span class="mlist__price">20</span></div>
+                <p class="mlist__desc">na mleku owsianym z owocami i granolą</p>
+              </li>
+              <li>
+                <div class="mlist__row"><span class="mlist__name">bajgle / kanapki</span><span class="mlist__lead"></span><span class="mlist__price">18</span></div>
+                <p class="mlist__desc">na chlebie z zakwasu — do wyboru: camembert i zielone dodatki · twarożek i rzodkiewka · pasta jajeczna i kiełki · szynka, pomidor i ogórek</p>
+              </li>
+              <li>
+                <div class="mlist__row"><span class="mlist__name">granola</span><span class="mlist__lead"></span><span class="mlist__price">20</span></div>
+                <p class="mlist__desc">chrupiąca mieszanka orzechów, nasion i suszonych owoców z syropem klonowym, jogurt grecki i świeże owoce</p>
+              </li>
+              <li>
+                <div class="mlist__row"><span class="mlist__name">pankejki</span><span class="mlist__lead"></span><span class="mlist__price">30</span></div>
+                <p class="mlist__desc">z owocami i syropem klonowym</p>
+              </li>
+              <li>
+                <div class="mlist__row"><span class="mlist__name">omlet</span><span class="mlist__lead"></span><span class="mlist__price">25</span></div>
+                <p class="mlist__desc">z prosciutto cotto, grana padano i warzywami</p>
+              </li>
+              <li>
+                <div class="mlist__row"><span class="mlist__name">sałatka</span><span class="mlist__lead"></span><span class="mlist__price">25</span></div>
+                <p class="mlist__desc">mieszanka sałat, ser feta, pomidorki, chrupiące nasiona, sos vinegrette i domowe pieczywo</p>
+              </li>
+            </ul>
+            <p class="mcard__banner">Do każdego śniadania małe americano lub cappuccino za <strong>pół ceny</strong>.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Reviews ===== -->
+    <section class="reviews section" id="opinie">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Opinie gości</span>
+          <h2>4,9 na 5 — i nie dziwota</h2>
+          <p class="section-head__sub">Średnia z <strong>261 opinii</strong> w Google. Oto kilka z nich.</p>
+        </div>
+
+        <div class="reviews__grid">
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="Ocena 5 na 5">★★★★★</div>
+            <blockquote>„Trafiłem tu szczęśliwym przypadkiem, odwiedzając Łódź pierwszy raz. Bardzo klimatyczna kawiarnia z niesamowicie miłą obsługą i pyszną kawą."</blockquote>
+            <figcaption><span class="quote__avatar" aria-hidden="true">S</span><span><strong>SzamaPrawda</strong><small>Lokalny przewodnik · Google</small></span></figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="Ocena 5 na 5">★★★★★</div>
+            <blockquote>„Smaczna kawa o delikatnym, acz stanowczym aromacie. Jabłecznik zaiste domowy, a deser z bezą również godny polecenia."</blockquote>
+            <figcaption><span class="quote__avatar" aria-hidden="true">P</span><span><strong>Piotr Tyski</strong><small>Lokalny przewodnik · Google</small></span></figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="Ocena 5 na 5">★★★★★</div>
+            <blockquote>„Czego chcieć więcej? Kawa z ciastem to tutaj super sprawa. Mało ludzi, miejsce poza łódzkim mainstreamem. Oby tak dalej 😊"</blockquote>
+            <figcaption><span class="quote__avatar" aria-hidden="true">J</span><span><strong>JG</strong><small>Lokalny przewodnik · Google</small></span></figcaption>
+          </figure>
+        </div>
+
+        <div class="reviews__cta reveal">
+          <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Kawiarnia%20Kawka%20Mi%C4%99dzy%20Innymi%2C%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Zobacz wszystkie opinie</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Visit / Contact ===== -->
+    <section class="visit section" id="kontakt">
+      <div class="wrap visit__inner">
+        <div class="visit__info">
+          <span class="kicker reveal">Odwiedź nas</span>
+          <h2 class="reveal">Wpadnij na kawkę</h2>
+
+          <ul class="info-list">
+            <li class="reveal">
+              <span class="info-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <div>
+                <h3>Adres</h3>
+                <p>Polskiej Organizacji Wojskowej 17<br />90-248 Łódź</p>
+                <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&query=Kawiarnia%20Kawka%20Mi%C4%99dzy%20Innymi%2C%20Polskiej%20Organizacji%20Wojskowej%2017%2C%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Otwórz w Mapach Google
+                  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </li>
+
+            <li class="reveal">
+              <span class="info-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4Z"/></svg>
+              </span>
+              <div>
+                <h3>Telefon</h3>
+                <p><a href="tel:+48791112080">791 112 080</a></p>
+              </div>
+            </li>
+
+            <li class="reveal">
+              <span class="info-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.58 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.21 8.8 2.2 12 2.2Zm0 4.86A4.94 4.94 0 1 0 16.94 12 4.94 4.94 0 0 0 12 7.06Zm0 1.8A3.14 3.14 0 1 1 8.86 12 3.14 3.14 0 0 1 12 8.86Zm5.14-3.2a1.15 1.15 0 1 1-1.15 1.15 1.15 1.15 0 0 1 1.15-1.15Z"/></svg>
+              </span>
+              <div>
+                <h3>Instagram</h3>
+                <p><a href="https://www.instagram.com/kawka_miedzyinnymi/" target="_blank" rel="noopener">@kawka_miedzyinnymi</a></p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="visit__hours reveal">
+          <div class="hours-card">
+            <h3>Godziny otwarcia</h3>
+            <ul class="hours" id="hours">
+              <li data-day="1"><span>Poniedziałek</span><span>09:00 – 19:00</span></li>
+              <li data-day="2"><span>Wtorek</span><span>09:00 – 19:00</span></li>
+              <li data-day="3"><span>Środa</span><span>09:00 – 19:00</span></li>
+              <li data-day="4"><span>Czwartek</span><span>09:00 – 19:00</span></li>
+              <li data-day="5"><span>Piątek</span><span>09:00 – 19:00</span></li>
+              <li data-day="6"><span>Sobota</span><span>09:00 – 19:00</span></li>
+              <li data-day="0"><span>Niedziela</span><span>13:00 – 19:00</span></li>
+            </ul>
+            <p class="hours-card__foot">
+              <span class="dot" aria-hidden="true"></span>
+              <span id="open-status-2">Sprawdzamy, czy otwarte…</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark brand__mark--light" aria-hidden="true">
+          <span class="brand__word">kawka</span>
+          <span class="brand__cafe">caf<span class="brand__e">é</span></span>
+        </span>
+        <p class="script footer__script">między innymi</p>
+        <p class="footer__tag">Kameralna kawiarnia na łódzkim Polesiu.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Stopka">
+        <a href="#about">O nas</a>
+        <a href="#menu">Menu</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="footer__contact">
+        <a href="https://www.google.com/maps/search/?api=1&query=Kawiarnia%20Kawka%20Mi%C4%99dzy%20Innymi%2C%20Polskiej%20Organizacji%20Wojskowej%2017%2C%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Polskiej Organizacji Wojskowej 17, Łódź</a>
+        <a href="tel:+48791112080">791 112 080</a>
+        <a href="https://www.instagram.com/kawka_miedzyinnymi/" target="_blank" rel="noopener" class="footer__ig">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.58 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.21 8.8 2.2 12 2.2Zm0 4.86A4.94 4.94 0 1 0 16.94 12 4.94 4.94 0 0 0 12 7.06Zm0 1.8A3.14 3.14 0 1 1 8.86 12 3.14 3.14 0 0 1 12 8.86Zm5.14-3.2a1.15 1.15 0 1 1-1.15 1.15 1.15 1.15 0 0 1 1.15-1.15Z"/></svg>
+          @kawka_miedzyinnymi
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Kawka — Między Innymi</span>
+      <span class="footer__made">Zaparzono z ☕ w Łodzi</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
